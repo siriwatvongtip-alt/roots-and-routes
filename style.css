@@ -156,3 +156,4 @@ tr.total td { font-weight: 700; border-top: 2px solid var(--ink); border-bottom:
   .included { grid-template-columns: 1fr; }
   body { font-size: 1rem; }
 }
+td.num + td.num, th.num + th.num { padding-left: 1.5rem; }
